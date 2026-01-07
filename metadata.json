@@ -1,0 +1,7 @@
+{
+  "name": "Personal AI",
+  "description": "একটি উন্নত বাংলা এআই সহকারী যা কথা বলতে পারে, নোট নিতে পারে এবং ফাইল বিশ্লেষণ করতে পারে।",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
